@@ -1,0 +1,46 @@
+body{
+    background-color: lightblue;
+    font-family: Arial;
+}
+
+form{
+    background-color: white;
+    width: 450px;
+    padding: 20px;
+    border: 2px solid black;
+    margin: 30px auto;
+}
+
+h1{
+    text-align: center;
+    color: blue;
+}
+
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="date"],
+select{
+    width: 200px;
+    height: 25px;
+}
+
+
+input[type="radio"],
+input[type="checkbox"]{
+    width: auto;
+}
+
+
+button{
+    background-color: blue;
+    color: white;
+    width: 100px;
+    height: 35px;
+    border: none;
+}
+
+button:hover{
+    background-color: darkblue;
+}
