@@ -8,15 +8,13 @@
 </head>
 <body>
     <center>
-    <form>
+    <form onsubmit="validateForm(event)">
         <h1>Registration Form</h1>
-        Enter username: <input type="text" required>
+        Enter username: <input type="text" placeholder="Enter username" name="username">
         <br><br>
-        Enter Email: <input type="email" required>
+        Enter password: <input type="password" placeholder="Enter password" name="password">
         <br><br>
-        Enter password: <input type="password" required>
-        <br><br>
-        Gender:    
+       <!--Gender:    
         Male<input type="radio" name="a">
         Female<input type="radio" name="a">
         <br><br>
@@ -41,10 +39,14 @@
         Favourite color: <input type="color">
         <br><br>
         Favourite Food: <input type="text">
-        <br><br>
-        <button type="submit">Register</button>
+        <br><br>--> 
+
+        <p id="error"></p>
+        <input type="submit" value="Register">
 
     </form>
     </center>
+
+    <script src="script.js"></script>
 </body>
 </html>
